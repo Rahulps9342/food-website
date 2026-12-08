@@ -1,0 +1,195 @@
+
+.footer-line {
+  width: 100%;
+  border: none;
+  border-top: 2px solid #e85d04;
+  margin: 0;
+}
+
+.footer {
+  width: 100%;
+  background-color: #1b1b1b;
+  color: #ffffff;
+  padding: 50px 40px 0;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 50px;
+  padding-bottom: 40px;
+}
+
+.footer-about h2 {
+  color: #e85d04;
+  font-size: 30px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer-about h2:hover {
+  color: #ff8533;
+}
+
+.footer-about p {
+  color: #cccccc;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 350px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+  font-size: 20px;
+  margin-bottom: 22px;
+  color: #ffffff;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.footer-links h3::after,
+.footer-contact h3::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 45px;
+  height: 3px;
+  background-color: #e85d04;
+  border-radius: 5px;
+}
+
+.footer-links p {
+  color: #cccccc;
+  font-size: 15px;
+  margin-bottom: 13px;
+  width: fit-content;
+  cursor: pointer;
+  transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+/* Hover effect for links */
+.footer-links p:hover {
+  color: #e85d04;
+  padding-left: 8px;
+  cursor: pointer;
+}
+
+.footer-contact p {
+  color: #cccccc;
+  font-size: 15px;
+  margin-bottom: 16px;
+  line-height: 1.6;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer-contact p:hover {
+  color: #e85d04;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  width: 100%;
+  border-top: 1px solid #444444;
+  padding: 22px 10px;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: #aaaaaa;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media screen and (max-width: 1024px) {
+  .footer {
+    padding: 45px 30px 0;
+  }
+
+  .footer-container {
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 30px;
+  }
+
+  .footer-about h2 {
+    font-size: 27px;
+  }
+
+  .footer-links h3,
+  .footer-contact h3 {
+    font-size: 19px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .footer {
+    padding: 40px 25px 0;
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+  }
+
+  .footer-about {
+    grid-column: 1 / -1;
+  }
+
+  .footer-about p {
+    max-width: 500px;
+  }
+
+  .footer-links p,
+  .footer-contact p {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .footer {
+    padding: 35px 20px 0;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding-bottom: 30px;
+  }
+
+  .footer-about {
+    grid-column: auto;
+  }
+
+  .footer-about h2 {
+    font-size: 26px;
+  }
+
+  .footer-about p {
+    font-size: 14px;
+  }
+
+  .footer-links h3,
+  .footer-contact h3 {
+    font-size: 18px;
+    margin-bottom: 18px;
+  }
+
+  .footer-links p,
+  .footer-contact p {
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+
+  .footer-bottom {
+    padding: 18px 5px;
+  }
+
+  .footer-bottom p {
+    font-size: 12px;
+  }
+}
